@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 横幅を90dpに絞ります。これでロゴが大幅に縮小されます -->
+    <!-- 縦幅は比率を維持して48dp程度に設定し、中央に配置します -->
+    <item
+        android:width="90dp"
+        android:height="48dp"
+        android:gravity="center">
+        <bitmap
+            android:src="@drawable/ic_launcher_foreground_img"
+            android:gravity="fill"
+            android:mipMap="true" />
+    </item>
+</layer-list>

@@ -1,0 +1,133 @@
+.training-analytics {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* セクション共通 */
+.analytics-section {
+    background: var(--color-white);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.analytics-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 12px;
+}
+
+.analytics-title {
+    font-family: var(--font-family-serif);
+    font-size: 1.0rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.analytics-total {
+    font-family: var(--font-family-sans);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+/* デフラグ風ビュー */
+.defrag-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    /* 右端まで行ったら折り返し */
+    width: 100%;
+    align-content: flex-start;
+}
+
+.defrag-block {
+    width: 10px;
+    height: 10px;
+    border-radius: 1px;
+    /* 少しだけ立体感を出す */
+    box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.3), inset -1px -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* 週次積み上げグラフ */
+.weekly-chart-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    /* 横スクロール可能に */
+    padding-bottom: 8px;
+    /* スクロールバー用スペース */
+}
+
+.weekly-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    height: 140px;
+    /* 数値表示用に少し高さを増やす */
+    /* 直近が右に来るようにする */
+    justify-content: flex-end;
+    min-width: max-content;
+    /* コンテンツ幅を確保 */
+    padding-top: 24px;
+    /* 上部の余裕 */
+}
+
+.weekly-bar-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    height: 100%;
+    justify-content: flex-end;
+}
+
+.weekly-bar-total {
+    font-family: var(--font-family-sans);
+    font-size: 0.65rem;
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+.weekly-bar {
+    width: 16px;
+    display: flex;
+    flex-direction: column-reverse;
+    /* 下から積み上げ */
+    border-radius: 2px 2px 0 0;
+    overflow: hidden;
+    position: relative;
+    /* ホバー時に詳細を表示するための基点 */
+}
+
+.weekly-segment {
+    width: 100%;
+    transition: height 0.3s ease;
+}
+
+/* 凡例 */
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-family: var(--font-family-sans);
+    color: var(--color-text-light);
+}
+
+.legend-color {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+}

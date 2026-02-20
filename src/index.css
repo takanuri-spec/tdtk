@@ -1,0 +1,49 @@
+:root {
+  /* Color Palette - Tailwind equivalents */
+  --color-base: #F5F5F4; /* Stone 100 - Washi */
+  --color-accent: #D97706; /* Amber 600 - Amber/Measurement Tool */
+  --color-text: #1C1917; /* Stone 900 - Ink */
+  --color-text-light: #57534E; /* Stone 500 */
+  --color-white: #FFFFFF;
+  --color-danger: #EF4444;
+
+  /* Fonts */
+  --font-family-serif: "Yu Mincho", "Hiragino Mincho ProN", "MS PMincho", serif;
+  --font-family-sans: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+
+  /* Spacing */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family-serif);
+  background-color: var(--color-base);
+  color: var(--color-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Utilities */
+.u-text-center { text-align: center; }
+.u-text-accent { color: var(--color-accent); }
+.u-flex-center { display: flex; justify-content: center; align-items: center; }
